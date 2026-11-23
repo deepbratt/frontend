@@ -25,4 +25,5 @@
 
 # broccoli-debug
 /DEBUG/
+!.env.example
 config.bat
